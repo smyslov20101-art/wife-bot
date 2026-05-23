@@ -8,8 +8,17 @@
 
 ## ⚡ Демо
 
-<!-- screenshots will go here -->
-*Скриншоты будут добавлены.*
+**1. Структурированный ввод натальной карты блоками**
+
+![Setup menu](docs/screenshots/01-setup-menu.jpg)
+
+**2. Карта сохранена → старт цикла → расчёт фазы**
+
+![Натальная карта сохранена](docs/screenshots/02-natal-saved-cycle.jpg)
+
+**3. «Расскажи про день» — фаза цикла + активные транзиты с орбисами**
+
+![Day report](docs/screenshots/03-day-report.jpg)
 
 ---
 
